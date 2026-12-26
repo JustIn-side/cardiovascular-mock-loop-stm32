@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+simulation/exports/
+*.kicad_prl
+*-backups/
+*.tmp
+.DS_Store
